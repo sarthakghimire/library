@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "category": "Fiction",
+    "language": "English",
+    "isAvailable": true,
+    "image": "https://static.wixstatic.com/media/8cc233_da3154cf2cdd4e979a841903fb3cf770~mv2.jpg/v1/fill/w_1585,h_2400,al_c,q_90/The%20Alchemist%20cover.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Muna Madan",
+    "author": "Laxmi Prasad Devkota",
+    "category": "Poetry",
+    "language": "Nepali",
+    "isAvailable": false,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1IA0c0ViGyfwV_mWjC0B41fr_I5w7G1eNbQ&s"
+  }
+]
